@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta name = "description" content = "Lab 1">
+        <meta name = "keywords" content = "INFO 1601, uwi, web">
+        <title>My First Website Page</title>
+        <meta name = "viewport" content = "width=device-width,initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+            <header> 
+                <h1>This is my first Website</h1>
+            </header>
+        <h2>This is a sub heading</h2>
+
+        <article>
+            <section>
+                <p hidden="true"> Hidden message</p>
+                <p title="my paragraph">Adds a tool tip when hovering</p>
+                <p style="color: rgb(89, 0, 255)"> Adding colour to text</p>
+                <p id ="para-1"> Attaches a unique identifier</p>
+                <p class="header-paras"> Attaches an identifier to group multiple elements </p> 
+                <img src="image.png"> Adds an image</img><br>
+                <input type="text"> Adds a text box <br>
+                <a href="https://weblabs.web.app/1601l1/#3"> Adds a hyperlink</a>
+            </section>
+
+            <section>
+                <b>bold</b> <br>
+                <hr>Adds a line breaks <hr>
+                <strong>Strong text</strong><br>
+            </section>
+
+            <section>
+                <code>code</code><br>
+                <samp>Sample output from a computer program</samp><br>
+                <kbd>Keyboard input</kbd><br>
+            </section>
+
+            <section>
+                <mark>highlighted text</mark> <br>
+                <em>Emphasized text</em><br>
+                <var>variable</var> <br>
+                <cite>citation</cite> <br>
+                <dfn>definition</dfn> <br>
+            </section>
+
+            <section>
+                <u>underlined</u> <br>
+                <s>strikethrough</s><br>
+                Text<sub>subscript</sub><br>
+                Text<sup>superscript</sup><br>
+            </section>
+
+            <pre> 
+                Preserves white space         
+                like this   .   
+                                    and This
+    and here.
+            </pre>
+        
+            <section>
+                <figure>
+                    <img src="https://lorempixel.com/200/200/cats" alt="a random cat">
+                    <figcaption>Fig 1. A random cat</figcaption>
+                </figure>
+           </section>
+            <section>
+               <details>
+                   <summary>Hobbies</summary>
+                   <ul>
+                    <li>Swimming</li>
+                    <li>Coding</li>
+                    <li>Music</li>
+                    <li>Memeing</li>
+                </ul>
+               </details>
+            </section>
+
+            <dialog id="mydialog">
+                This is a dialog
+                <a href="javascript:mydialog.removeAttribute('open')">close</a>
+            </dialog>
+
+            <a href="javascript:document.querySelector('#mydialog').setAttribute('open', true)">
+                Open Dialog
+            </a>
+
+        </article>
+         
+    </body>
+</html>
